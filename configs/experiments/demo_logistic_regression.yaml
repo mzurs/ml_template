@@ -1,0 +1,32 @@
+# A complete, runnable experiment configuration.
+# Change this file to create a new experiment; avoid editing Python code for parameter changes.
+
+project:
+  name: demo-tabular-classification
+  task: binary_classification
+  description: "Synthetic example used to demonstrate the project template."
+
+data:
+  path: data/raw/demo.csv
+  target_column: target
+  test_size: 0.20
+  validation_size: 0.15
+  stratify: true
+  random_seed: 42
+
+model:
+  name: logistic_regression
+  params:
+    max_iter: 500
+    class_weight: null
+    C: 1.0
+
+training:
+  random_seed: 42
+
+evaluation:
+  average: binary
+  positive_label: 1
+
+output:
+  runs_dir: artifacts/runs

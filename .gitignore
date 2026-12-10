@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments and local secrets
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Editor / operating system
+.vscode/*
+!.vscode/tasks.json
+.idea/
+.DS_Store
+
+# Data: keep only the small synthetic example in this template.
+data/raw/*
+!data/raw/demo.csv
+data/interim/*
+data/processed/*
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+
+# Experiment outputs can become very large.
+artifacts/*
+!artifacts/runs/
+!artifacts/runs/.gitkeep
+
+# Local model caches
+.cache/
+hf_cache/
+wandb/
+mlruns/

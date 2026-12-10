@@ -1,0 +1,32 @@
+# Shared baseline configuration.
+# Experiment-specific YAML files can override these values. In this starter template,
+# each experiment file is a complete config so the loader remains intentionally simple.
+
+project:
+  name: ml-research-project
+  task: binary_classification
+  description: "Describe the research question and intended use here."
+
+data:
+  path: data/raw/demo.csv
+  target_column: target
+  test_size: 0.20
+  validation_size: 0.15
+  stratify: true
+  random_seed: 42
+
+model:
+  name: logistic_regression
+  params:
+    max_iter: 500
+    class_weight: null
+
+training:
+  random_seed: 42
+
+evaluation:
+  average: binary
+  positive_label: 1
+
+output:
+  runs_dir: artifacts/runs

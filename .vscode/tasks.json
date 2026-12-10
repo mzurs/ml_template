@@ -1,0 +1,25 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "ML: Train demo",
+      "type": "shell",
+      "command": "uv run ml-template train --config configs/experiments/demo_logistic_regression.yaml",
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "ML: Evaluate demo test split",
+      "type": "shell",
+      "command": "uv run ml-template evaluate --config configs/experiments/demo_logistic_regression.yaml --split test",
+      "problemMatcher": []
+    },
+    {
+      "label": "ML: Run tests",
+      "type": "shell",
+      "command": "uv run pytest",
+      "group": "test",
+      "problemMatcher": []
+    }
+  ]
+}
